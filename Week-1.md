@@ -17,7 +17,9 @@ Albert: Setup environs and worked on HelloWorld. IntelliJ command line is a poin
 
 Yousef: Worked on HelloWorld had a few troubles with javac command
 
-Dave: cloning from command line had some trouble with authentication password. Figured it out and has it squared.
+Dave: cloning from command line had some trouble with authentication password. Figured it out and has it squared. Utilized token authentication
+
+Damola: worked on environs, Utilized token authentication. Require some work on setting JAVA_HOME path to become permanent. 
 
 ## Thursday Standup
 
