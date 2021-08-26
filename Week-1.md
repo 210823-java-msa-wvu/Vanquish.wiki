@@ -22,5 +22,20 @@ Dave: cloning from command line had some trouble with authentication password. F
 Damola: worked on environs, Utilized token authentication. Require some work on setting JAVA_HOME path to become permanent. 
 
 ## Thursday Standup
+Anthony: Practiced Loops, got maven path working.
+
+Albert: Worked on todolist, added more functionality. Will review HTML and SQL
+
+Sylvestre: Went over recordings from day 1 and day 2. Worked on todolist and worked on git bash. Will review HTML and SQL and future video
+
+Sergio: Reviewed last video. Helped with understanding. Worked on github and will keep with class progress.
+
+Robert: Worked on Hackerrank activities. Will look class notes today
+
+David: Played Tennis, setup visual code notes.
+
+Yousef: Went through class notes and todolist iterations.
+
+Damola: Fixed paths by utilizing zsh terminal properties.
 
 ## Friday Standup
