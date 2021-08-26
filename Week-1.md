@@ -13,7 +13,7 @@ Robert: Setup environs, worked on IntelliJ
 
 Anthony: worked on the git cloning repository, switching files
 
-Albert: Setup environs and worked on HelloWorld. IntelliJ command line is a point of review. Will be reviewing SDLC and prepare 
+Albert: Setup environs and worked on HelloWorld. IntelliJ command line is not working. Will be reviewing SDLC and prepare 
 
 Yousef: Worked on HelloWorld had a few troubles with javac command
 
