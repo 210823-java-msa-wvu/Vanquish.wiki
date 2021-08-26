@@ -32,7 +32,7 @@ Sergio: Reviewed last video. Helped with understanding. Worked on github and wil
 
 Robert: Worked on Hackerrank activities. Will look class notes today
 
-David: Played Tennis, setup visual code notes.
+David: Played Tennis, setup visual code notes. Also studied GIT, JAVA, and SDLC notes for 2 hours.
 
 Yousef: Went through class notes and todolist iterations.
 
