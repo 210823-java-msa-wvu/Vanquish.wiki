@@ -22,7 +22,7 @@ Dave: cloning from command line had some trouble with authentication password. F
 Damola: worked on environs, Utilized token authentication. Require some work on setting JAVA_HOME path to become permanent. 
 
 ## Thursday Standup
-Anthony: Practiced Loops, got maven path working.
+Anthony: Practiced Loops, initiated iteration 2 by activating maven in IntelliJ.
 
 Albert: Worked on todolist, added more functionality. Will review HTML and SQL
 
