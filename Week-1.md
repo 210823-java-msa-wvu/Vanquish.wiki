@@ -51,7 +51,7 @@ Sylvestre: Went through Day 3 & 4 videos, mastered constructors, scopes, if and 
 
 Sergio: Happy with the class, followed through till HTML. QC questions preparation. Went through todolist. Roadblock:HTML & todolist
 
-Albert: Mainly looked at the database, DML, DDL, DCL. Queries on DBeaver, worked on iteration 1, Java database connection. Roadblock:iteration 2
+Albert: Mainly looked at the database, DML, DDL, DQL, TCL Queries on DBeaver, worked on iteration 1 of todoList. Plan to look into Java database connection. Roadblock: going over iteration 2
 
 Damola: Looked over notes, preparing vocab for review such as JRE, and JDK. Roadblock: SQL command running from repo
 
