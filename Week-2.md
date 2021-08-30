@@ -15,8 +15,10 @@
 3. Encapsulation and Abstraction distinction
 
 ## Robert
-1. Went over Javascript and SQL, 
+1. Went over Javascript and SQL
+ 
 2. Will review for QC
+
 3. Tomcat functioning
 
 ## Dave
