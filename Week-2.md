@@ -6,7 +6,7 @@
 
 
 <h1>Monday</h1>
-
+```
 
 
 ## Albert
@@ -64,7 +64,7 @@
 2. Review soft skills 
 
 3. Mouse issues
-
+```
 
 <h1>Tuesday</h1>
 
