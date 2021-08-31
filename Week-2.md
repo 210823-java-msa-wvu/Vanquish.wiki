@@ -5,7 +5,7 @@
 > What roadblocks are you facing?
 
 
-<h1><b>Monday</b></h1>
+<h1>Monday</h1>
 
 
 
@@ -14,7 +14,7 @@
 
 2. Keep reviewing for the quiz as well
 
-3. Encapsulation and Abstraction distinction
+3. Encapsulation and Abstraction <b>distinction</b>
 
 ## Robert
 1. Went over Javascript and SQL
