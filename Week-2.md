@@ -72,64 +72,64 @@
 
 
 ## Albert
-1. 
+1. Completed MC mock QC and 1 on 1. Also SQL code challenges
 
-2. 
+2. Do some more code challenge, Work on HTML and SQL
 
-3. 
+3. Stuck on a code challenge
 
 
 ## Robert
-1. 
+1. 1 on 1, Studied SQL, HTML, Java, and IDE. Was good on Pillars and completed initial SQL
 
-2. 
+2. Will focus on studying, finish latter SQL challenge
 
-3. 
+3. Work on Tomcat enviro
 
 
 ## Dave
-1. 
+1. Studied a lot, made flashcards
 
-2. 
+2. More studying
 
-3. 
+3. No current roadblocks
 
 
 ## Anthony
-1. 
+1. Did the SQL code challenge, Reviewed terms from 1 on 1
 
-2. 
+2. SQL and HTML study
 
-3. 
+3. Coding challenge has a error
 
 ## Yousef
-1. 
+1. Reviewed more notes for QC
 
-2. 
+2. Work on syntax and muscle memory
 
-3. 
+3. Procrastination
 
 ## Sergio
-1. 
+1. Reviewed last week videos, Resorted packages and classes
 
-2. 
+2. SQL code challenge, and finish HTML review
 
-3. 
+3. Iteration 1 import (git), HTML 
 
 ## Slyvestre
-1. 
+1. Working on cementing git, java, and prior knowledge, interview skill review
 
-2. 
+2. Javascript, and HTML
 
-3. 
+3. Tomcat, sleep and procrastination 
 
 
 ## Damola
-1. 
+1. Reviewing for 1 on 1, JavaScript review. Course overview review.
 
-2. 
+2. Finish SQL code challenge, Review more topics. Work on docker setup
 
-3. 
+3. Ensuring studying is efficient and proper review
 
 
 <h1>Wednesday</h1>
