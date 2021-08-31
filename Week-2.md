@@ -14,7 +14,7 @@
 
 2. Keep reviewing for the quiz as well
 
-3. Encapsulation and Abstraction <b>distinction</b>
+3. Encapsulation and Abstraction distinction
 
 ## Robert
 1. Went over Javascript and SQL
