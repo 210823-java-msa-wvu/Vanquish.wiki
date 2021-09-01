@@ -138,67 +138,67 @@
 
 
 ## Albert
-1. 
+1. Yesterday worked on SQL challenge set
 
-2. 
+2. Keep working on problem set 
 
-3. 
+3. Stuck on question 7, details needed
 
 
 ## Robert
-1. 
+1. Went over assignment, notes
 
-2. 
+2. Work on hacker challenge, review notes, and look over assignment
 
-3. 
+3. Results of Quiz
 
 
 ## Dave
-1. 
+1. Worked on assignment
 
-2. 
+2. Continue working on assignment, and review previous notes in prep for project. 
 
-3. 
+3. Speed of working on assignment
 
 
 ## Anthony
-1. 
+1. Worked on assignment, up to 7, Got some flashcards.
 
-2. 
+2. Write down notes to flashcards
 
-3. 
+3. Roadblock: woke up late, Some assignment questions
 
 
 ## Yousef
-1. 
+1. Worked on mock qc points, vocab
 
-2. 
+2. Look at project and assignments
 
-3. 
+3. Working on assignment code running
 
 
 ## Sergio
-1. 
+1. Yesterday, woke up early
 
-2. 
+2. Need to work on git branch
 
-3. 
+3. Assignment
 
 
 ## Slyvestre
-1. 
+1. Worked on assignment and SQL hackerrank
 
-2. 
+2. Focus on project and review recordings
 
-3. 
+3. Assignment, 
 
 
 ## Damola
-1. 
+1. Reviewed some notes
 
-2. 
+2. Look over assignment, and project details
 
-3. 
+3. Practice pseudocode, and ensure reservoir of techniques becomes suitable for coding challenges
 
 
 <h1>Thursday</h1>
