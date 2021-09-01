@@ -131,6 +131,7 @@
 
 3. Ensuring studying is efficient and proper review
 
+---
 
 <h1>Wednesday</h1>
 
