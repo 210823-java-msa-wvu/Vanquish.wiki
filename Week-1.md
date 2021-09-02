@@ -7,7 +7,7 @@ Notes from your standups from week 1 go here.
 ## Wednesday Standup
 Sergio: Started on the Revature course and worked on github, finished environment setup
 
-Slyvestre: Pretty tired, familiarized with git and github, and wanted to take a look the human resources ahead of time 
+Sylvestre: Pretty tired, familiarized with git and github, and wanted to take a look the human resources ahead of time 
 
 Robert: Setup environs, worked on IntelliJ
 
