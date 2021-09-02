@@ -51,7 +51,7 @@
 
 3.SQL and HTML
 
-## Slyvestre
+## Sylvestre
 1.Review QC, Interview and soft skills review
 
 2.Key term
@@ -116,7 +116,7 @@
 
 3. Iteration 1 import (git), HTML 
 
-## Slyvestre
+## Sylvestre
 1. Working on cementing git, java, and prior knowledge, interview skill review
 
 2. Javascript, and HTML
@@ -185,7 +185,7 @@
 3. Assignment
 
 
-## Slyvestre
+## Sylvestre
 1. Worked on assignment and SQL hackerrank
 
 2. Focus on project and review recordings
@@ -206,60 +206,60 @@
 
 
 ## Albert
-1.
+1. Worked on problem set and iteration 2 of todolist
 
-2.
+2. Plan to work on SQL, project 0 
 
-3.
+3. Connection interface JDBC library connection
 
 ## Robert
-1.
+1. Exceptions, and weak points in notes(HTTP)
 
-2.
+2. Work on project and watch other group's projects
 
-3.
+3. Everything is working hardware wise, definition learning 
 
 ## Dave
-1.
+1. Took a break
 
-2.
+2. Finish assignments by tonight
 
-3.
+3. Familiarizing Java syntax, no issue with algorithms, path settings for database
 
 ## Anthony
-1.
+1. Went over notes, and exceptions
 
-2.
+2. Do more assignments
 
-3.
+3. Sitting down and going over topics at the end of the day
 
 ## Yousef
-1.
+1. Went over notes more yesterday
 
-2.
+2. More SQL review
 
-3.
+3. More work on assignments
 
 ## Sergio
-1.
+1. Went over Tuesday recordings
 
-2.
+2. Review yesterday's recording and continue assignments
 
-3.
+3. Time management
 
-## Slyvestre
-1.
+## Sylvestre
+1. Reviewed Friday and Tuesday videos, and did assignment questions
 
-2.
+2. Will review yesterday, and today's video recordings and create a timeline
 
-3.
+3. Time management, assignments
 
 ## Damola
-1.
+1. Went over docker tutorial on revature pro, exception, and collection notes
 
-2.
+2. Will continue on assignment questions
 
-3.
+3. Blocking out time after course
 
 <h1>Friday</h1>
 
