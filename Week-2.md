@@ -200,6 +200,7 @@
 
 3. Practice pseudocode, and ensure reservoir of techniques becomes suitable for coding challenges
 
+---
 
 <h1>Thursday</h1>
 
@@ -260,6 +261,7 @@
 2. Will continue on assignment questions
 
 3. Blocking out time after course
+---
 
 <h1>Friday</h1>
 
