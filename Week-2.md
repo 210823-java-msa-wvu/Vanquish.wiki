@@ -268,63 +268,63 @@
 
 
 ## Albert
-1.
+1. Was slacking a little, created some ideas for project 0
 
-2. 
+2. Work on project more, See how far it can go
 
-3. 
+3. Clear idea is still not defined
 
 ## Robert
-1.
+1. Went over syntax and css, setup DBeaver. Created a diagram for project 0
 
-2. 
+2. Make criteria and check on it meeting requirements
 
-3. 
+3. Dependent on criteria reaching
 
 
 ## Dave
-1.
+1.  Worked on SQL and java assignments
 
-2. 
+2. Work on project 0 
 
-3. 
+3. Didn't stop after 5 hours due to DB password issue.
 
 
 ## Anthony
-1.
+1. Worked on DB beaver and assignments
 
-2. 
+2. Ask about project 0 and talk with Dan
 
-3. 
+3. Where to start
 
 
 ## Yousef
-1.
+1. Accomplished more SQL and CSS
 
-2. 
+2. Work on project
 
-3. 
+3. Daily stress
 
 
 ## Sergio
-1.
+1. Relaxed yesterday
 
-2. 
+2. Make project diagram
 
-3. 
+3. Procrastination, will make studying over the weekend a focus
 
 
 ## Sylvestre
-1.
+1. Fixed tires yesterday and took a nap. Practiced SQL
 
-2. 
+2. Work on criteria today
 
-3. 
+3. Java programming assignment
 
 
 ## Damola
-1.
+1. Reviewed notes, Worked on SQL questions and looked over Java assignment
 
-2. 
+2. Work on project 0 and define goals
 
-3. 
+3. Figure out my pseudocode and Java assignments, Had issue with SQL that was resolved
