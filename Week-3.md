@@ -64,58 +64,58 @@
 
 
 ## Albert
-1. 
+1. Finished project yesterday
 
-2. 
+2. Test project and plan additional features, SQL assignments
 
-3. 
+3. None currently
 
 ## Robert
-1. 
+1. Went over subjects from yesterday class, Helped Jason with his project
 
-2. 
+2. Work on project today
 
-3. 
+3. No distinguishable roadblocks
 
 ## Dave
-1. 
+1. Reviewed video, set up log in and created interfaces 
 
-2. 
+2. Finish project today, help others if they need it.
 
-3. 
+3. Finish current interfaces
 
 ## Anthony
-1. 
+1. Project 0 work
 
-2. 
+2. Work on project more
 
-3. 
+3. AWS, Java, SQL error
 
 ## Yousef
-1. 
+1. Worked on project and notes
 
-2. 
+2. Work on projects more
 
-3. 
+3. Service logic and database FKs
 
 ## Sergio
-1. 
+1. Worked on project, finish database
 
-2. 
+2. Work on Java database connection
 
-3. 
+3. Database connection
 
 ## Sylvestre
-1. 
+1. Went over Friday & Tuesday recordings, Completed Database connection, Need more data and tables
 
-2. 
+2. Project work
 
-3. 
+3. Implementation understanding
 
 ## Damola
-1. 
+1. Finished table and data, and create models
 
-2. 
+2. Work on repos and app driver
 
-3. 
+3. Coding comprehension
 ---
