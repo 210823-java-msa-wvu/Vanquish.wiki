@@ -120,10 +120,17 @@
 3. Coding comprehension
 ---
 <h2>Group assignment: Concepts and terminology</h2>
+
 - S3/S3 Glacier Albert
+
 - API Gateway
+
 - CodeBuild
+
 - Route 53 Robert
+
 - IaaS vs 
+
    - PaaS vs 
+
       - Saas
