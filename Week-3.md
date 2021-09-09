@@ -140,60 +140,60 @@
 
 
 ## Albert
-1. 
+1. Completed project 0 and showed demo
 
-2. 
+2. Add a unit test for java functions, look into front end
 
-3. 
+3. Looking into fronted setup
 
 ## Robert
-1. 
+1. Worked on project 0, and assignments of AWS
 
-2. 
+2. Work more on project around 60% done
 
-3. 
+3. None currently
 
 ## Dave
-1.  
+1. Close to having project 0 complete
 
-2. 
+2. User testing and improvements to project 0
 
-3. 
+3. Login returns boolean, but user type variable should be stored for type. Variable scopes as well
 
 ## Anthony
-1. 
+1. Worked on project yesterday
 
-2. 
+2. More project 0 work
 
-3. 
+3. Copying content from one table to another
 
 ## Yousef
-1. 
+1. Worked on project entirely
 
-2. 
+2. Focus on project, work on notes if possible
 
-3. 
+3. Project 0 implementation
 
 ## Sergio
-1. 
+1. Work on project 0
 
-2. 
+2. Continue working on project 0, work on assignments
 
-3. 
+3. None currently
 
 ## Sylvestre
-1.
+1. Concentrated on project 0 
 
-2. 
+2. As much work with project 0
 
-3. 
+3. Login, and account creation, Sleep
 
 ## Damola
-1. 
+1. Worked on project 0 setup and github desktop use to keep branches updated
 
-2. 
+2. Work on more 
 
-3. 
+3. Getting good sleep
 ---
 
 <h1>Friday</h1>
