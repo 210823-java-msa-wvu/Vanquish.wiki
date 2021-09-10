@@ -201,58 +201,58 @@
 
 
 ## Albert
-1. 
+1. Chilled and rested
 
-2. 
+2. Review Java and JavaScript
 
-3. 
+3. More rest needed
 
 ## Robert
-1. 
+1. Focused on project, made progress
 
-2. 
+2. Finish project by Sunday
 
-3. 
+3. Not going as fast on project wanted
 
 ## Dave
-1.  
+1. Finished project
 
-2. 
+2. Prepare for 1 on 1 and QCs, Go through Labs
 
-3. 
+3. Preparation for next week and Project test implementation decision conflicts, Hackerrank algorithms 
 
 ## Anthony
-1. 
+1. Working on project, almost done
 
-2. 
+2. Working on project more
 
-3. 
+3. Exception on project, and extra features
 
 ## Yousef
-1. 
+1. Focus on project
 
-2. 
+2. Work on project
 
-3. 
+3. Focus on min requirements and not going over
 
 ## Sergio
-1. 
+1. Worked on project
 
-2. 
+2. Work on fixing repo
 
-3. 
+3. Dao on user repo
 
 ## Sylvestre
-1.
+1. Worked on project after class
 
-2. 
+2. Focus on project
 
-3. 
+3. In project connecting to get username and password, and menu
 
 ## Damola
-1. 
+1. Worked on project and made headway on Repo
 
-2. 
+2. Focus on fixing repos, make good outlines on today
 
-3. 
+3. Currently fixing repo and creating Menu 
 ---
