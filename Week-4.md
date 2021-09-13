@@ -3,60 +3,60 @@
 
 
 ## Albert
-1. 
+1. Worked on reviewing for quiz, Finished project 0
 
-2. 
+2. Look into Javascript for project 1, Keep on studying
 
-3. 
+3. No roadblock yet
 
 ## Robert
-1. 
+1. Worked on project, Almost completely done, needs testing
 
-2. 
+2. Work on testing
 
-3. 
+3. Conceptual understanding, QC and 1 on 1 meetings
 
 ## Dave
-1. 
+1. Finished project friday night, Reviewed labs
 
-2. 
+2. Might try to put in JUnit testing
 
-3. 
+3. Studying material for 1 on 1
 
 ## Anthony
-1. 
+1. Studied for the quiz all weekend
 
-2. 
+2. Project will be focus
 
-3. 
+3. 1 on 1
 
 ## Yousef
-1. 
+1. Worked on project, and reviewed notes
 
-2. 
+2. Work on more notes and finish up project
 
-3. 
+3. Project
 
 ## Sergio
-1. 
+1. Working on project 0
 
-2. 
+2. Working on project 0
 
-3. 
+3. get balance and transaction, as well as get over roadblocks 
 
 ## Sylvestre
-1. 
+1. Worked on project 0, Had slowed some
 
-2. 
+2. Debug and Exception
 
-3. 
+3. Finishing the most of project 0 and getting ready for 1 on 1
 
 ## Damola
-1. 
+1. Work on project 0, finish log in and authenticated user check
 
-2. 
+2. Finish up insert and view functions
 
-3. 
+3. Interface interactions with updates
 ---
 <h1>Tuesday</h1>
 
