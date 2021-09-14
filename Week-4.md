@@ -63,60 +63,60 @@
 
 
 ## Albert
-1. 
+1. Studied Quiz, 
 
-2. 
+2. Look into servlet,
 
-3. 
+3. Frontend work
 
 ## Robert
-1. 
+1. Finished Project and submitted it, Did well with 1 on 1
 
-2. 
+2. Study materials
 
-3. 
+3. Get into studying mindset
 
 ## Dave
-1. 
+1. Practice demonstration, and study topics from 1 on 1s, Edited project
 
-2. 
+2. Study today, Persistence is key
 
-3. 
+3. Saturday regret
 
 ## Anthony
-1. 
+1. Finished project and troubleshooted
 
-2. 
+2. Focus on studying, and clean up project
 
-3. 
+3. Mental block from warning
 
 ## Yousef
-1. 
+1. Worked on project almost finished
 
-2. 
+2. Will finish today
 
-3. 
+3. Project parts
 
 ## Sergio
-1. 
+1. Project 0, Need to finish Admin view
 
-2. 
+2. Finish project 0, see any issues and prepare for presentation
 
-3. 
+3. Administrator view setup
 
 ## Sylvestre
-1. 
+1. Project 0
 
-2. 
+2. Project 0, Need to apply try catches
 
-3. 
+3. Project 0
 
 ## Damola
-1. 
+1. Worked on Project 0, updated Repos
 
-2. 
+2. Finish project 0, Study collections
 
-3. 
+3. Pacing
 ---
 <h1>Wednesday</h1>
 
