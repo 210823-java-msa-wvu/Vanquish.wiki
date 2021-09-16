@@ -120,7 +120,7 @@
 ---
 <h1>Wednesday</h1>
 
-
+<h2>Project 0 Presentations</h2>
 
 ## Albert
 1. 
@@ -183,60 +183,60 @@
 
 
 ## Albert
-1. 
+1. Looked into servlet
 
-2. 
+2. Work on practical servlet examples
 
-3. 
+3. Understanding all the workings of servlets
 
 ## Robert
-1. 
+1. Did presentation take servlet notes, relaxed and played video games
 
-2. 
+2. Take on working on more servlet material
 
-3. 
+3. Quizzes and  1 on 1s
 
 ## Dave
-1. 
+1. All topics into flashcards
 
-2. 
+2. Study topics for 1 on 1s
 
-3. 
+3. 1 on 1s
 
 ## Anthony
-1. 
+1. Did some notes, relaxed
 
-2. 
+2. Write more notes and study
 
-3. 
+3. Quizzes
 
 ## Yousef
-1. 
+1. Worked on servlets
 
-2. 
+2. Working on Servlets
 
-3. 
+3. Understanding servlets
 
 ## Sergio
-1. 
+1. Relaxed 
 
-2. 
+2. Servlet study
 
-3. 
+3. Tomcat
 
 ## Sylvestre
-1. 
+1. Picked up mom
 
-2. 
+2. Go over yesterday and today recordings, make some flash cards
 
-3. 
+3. Tomcat working
 
 ## Damola
-1. 
+1. Relaxed
 
-2. 
+2. Work on servlets, and Factory design. 
 
-3. 
+3. Collection hierarchy 
 ---
 <h1>Friday</h1>
 
