@@ -243,58 +243,58 @@
 
 
 ## Albert
-1. 
+1. Worked on servlets, print writer in html
 
-2. 
+2. See what Dan teaches, and play with new techniques
 
-3. 
+3. Grasp project applications of the materials
 
 ## Robert
-1. 
+1. Went over servlet demo and beans, finished registration
 
-2. 
+2. follow along and study
 
-3. 
+3. Computer giving fits, but nothing new
 
 ## Dave
-1. 
+1. Made more flashcards for every topic
 
-2. 
+2. Make flashcards for topics this week
 
-3. 
+3. Study new stuff to let it sink
 
 ## Anthony
-1. 
+1. Went over servlet notes, 
 
-2. 
+2. servlet and html notes note review
 
-3. 
+3. nothing yet
 
 ## Yousef
-1. 
+1. HTML, java, and servlets
 
-2. 
+2. Review vod of servlets
 
-3. 
+3. Servlet understanding and application
 
 ## Sergio
-1. 
+1. Reviewed 60% of yesterday's class, understanding servlet lifecycle
 
-2. 
+2. Finish rewatching yesterday, Wednesday, and Tuesday video
 
-3. 
+3. Demos follow through
 
 ## Sylvestre
-1. 
+1. Went over classes from Tuesday
 
-2. 
+2. Focus on catching up with material
 
-3. 
+3. None currently with catching up
 
 ## Damola
-1. 
+1. Reviewed Collection Hierarchy, and did a Factory design pattern example
 
-2. 
+2. Review servlets, and exception hierarchy
 
-3. 
+3. Project 0 over feels good
 ---
