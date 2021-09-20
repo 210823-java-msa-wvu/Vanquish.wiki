@@ -2,60 +2,60 @@
 
 
 ## Albert
-1. 
+1. Played with code for servlets, looked into iteration 3 of todo, Try to add to project 0 on frontend
 
-2. 
+2. Study for QC, mess with Servlets more
 
-3. 
+3. Servlet UI navigation, Project 1, Further servlet understanding 
 
 ## Robert
-1. 
+1. House cleaning and various material review
 
-2. 
+2. Continue studying and review project 1 requirements
 
-3. 
+3. Preparing for QC, quizzes, and project 1
 
 ## Dave
-1. 
+1. Coding along Library servlet, made flashcards for every subject
 
-2. 
+2. Keep trying to memorize terms and review study guide, work on project 1
 
-3. 
+3. 1 on 1 and QC verbal explanations being effective. Key word memorization
 
 ## Anthony
-1. 
+1. Redoing notes
 
-2. 
+2. Work on week 4
 
-3. 
+3. Quiz nerves
 
 ## Yousef
-1. 
+1. Studied notes and servlets
 
-2. 
+2. Do more of the same
 
-3. 
+3. Procrastination
 
 ## Sergio
-1. 
+1. Studied for QC and quiz, concept and definition review
 
-2. 
+2. Study for QC
 
-3. 
+3. Studying 
 
 ## Sylvestre
-1. 
+1. Did flashcards, worked on servlets. CSS, HTML, servlet review
 
-2. 
+2. QC preparation
 
-3. 
+3. Being more productive on Sundays
 
 ## Damola
-1. 
+1. Studied Java and Servlets, CSS and HTML
 
-2. 
+2. Work on study guide
 
-3. 
+3. Project 1, and QC
 ---
 <h1>Tuesday</h1>
 
