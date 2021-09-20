@@ -118,7 +118,6 @@
 ---
 <h1>Wednesday</h1>
 
-<h2>Project 0 Presentations</h2>
 
 ## Albert
 1. 
