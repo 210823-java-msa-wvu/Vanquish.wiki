@@ -61,60 +61,60 @@
 
 
 ## Albert
-1. 
+1. Worked on Servlet, and studied for QC
 
-2. 
+2. Once QC is done study more servlet and study for project 1
 
-3. 
+3. Navigation through web browser with servlet
 
 ## Robert
-1. 
+1. Went over Javascript, worked on notes
 
-2. 
+2. Do more notes, design uml for project 1
 
-3. 
+3. Learning everything for QCs, and 1 on 1s
 
 ## Dave
-1. 
+1. Made flashcards for yesterday's topics and reviewed videos for javascript
 
-2. 
+2. Work on project 1
 
-3. 
+3. Focus on keeping up with Dan
 
 ## Anthony
-1. 
+1. Worked on project some, reviewed QC a little
 
-2. 
+2. Answer as much questions for QC as possible
 
-3. 
+3. Forgeting the QC
 
 ## Yousef
-1. 
+1. Went over Javascript and studied notes
 
-2. 
+2. More about project 1
 
-3. 
+3. Understanding more about project 1 frontend
 
 ## Sergio
-1. 
+1. Study for QC, try to answer all questions on
 
-2. 
+2. Start sketching for project 1 diagram
 
-3. 
+3. procrastination
 
 ## Sylvestre
-1. 
+1. Made flashcards for QC, and reviewed topics for QC
 
-2. 
+2. Make a uml doc for project 1
 
-3. 
+3. No roadblocks right now
 
 ## Damola
-1. 
+1. Studied java topics
 
-2. 
+2. Work on project
 
-3. 
+3. varying study topics
 ---
 <h1>Wednesday</h1>
 
