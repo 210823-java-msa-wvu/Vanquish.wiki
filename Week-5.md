@@ -86,7 +86,7 @@
 
 2. Answer as much questions for QC as possible
 
-3. Forgeting the QC
+3. Forgetting the QC
 
 ## Yousef
 1. Went over Javascript and studied notes
@@ -120,60 +120,60 @@
 
 
 ## Albert
-1. 
+1. Looked at XMLhttp code
 
-2. 
+2. Review yesterday's recordings
 
-3. 
+3. Project 1 uncertainty 
 
 ## Robert
-1. 
+1. Recovered from QC
 
-2. 
+2. Studying and getting started on project 1, some pseudocode
 
-3. 
+3. Stress and sleep
 
 ## Dave
-1. 
+1. Went over yesterday's video
 
-2. 
+2. Dive into project 1
 
-3. 
+3. Mondays
 
 ## Anthony
-1. 
+1. Studying, and worked on project
 
-2. 
+2. Work on project, complete the database, work on repos
 
-3. 
+3. Studying
 
 ## Yousef
-1. 
+1. Learned AJAX and went over notes
 
-2. 
+2. Mostly focus on project 1
 
-3. 
+3. Procrastination
 
 ## Sergio
-1. 
+1. Relaxed
 
-2. 
+2. Work on project 1
 
-3. 
+3. Studying in cramped spaces
 
 ## Sylvestre
-1. 
+1. Rearranged schedule, slept earlier
 
-2. 
+2. Make more flashcards, outline project 1, make a plan
 
-3. 
+3. Being more organized
 
 ## Damola
-1. 
+1. Created project 1 repo and created some flashcards
 
-2. 
+2. Work on project 1 and create more flashcards
 
-3. 
+3. Proper spacing
 ---
 <h1>Thursday</h1>
 
