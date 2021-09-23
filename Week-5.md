@@ -179,60 +179,60 @@
 
 
 ## Albert
-1. 
+1. Finished database for project 1
 
-2. 
+2. Consider backend for project 1, finish basic daos
 
-3. 
+3. Yesterday's class code page navigation 
 
 ## Robert
-1. 
+1. JavaScript notes, 
 
-2. 
+2. Starting on project 1 with UML diagram
 
-3. 
+3. Stress and Intimidation
 
 ## Dave
-1. 
+1. Caught up on notecards and material
 
-2. 
+2. Furthering understanding
 
-3. 
+3. Library Servlet
 
 ## Anthony
-1. 
+1. QC partial studying, retype answers in own words, Project repos
 
-2. 
+2. More notes
 
-3. 
+3. Not sleeping
 
 ## Yousef
-1. 
+1. Watched VODs, work on project 1
 
-2. 
+2. work on project 1, watch more VODs
 
-3. 
+3. Procrastination
 
 ## Sergio
-1. 
+1. Focused on project 1, Users, variables, and classes
 
-2. 
+2. QC, quiz, and project 1 studying
 
-3. 
+3. Organization
 
 ## Sylvestre
-1. 
+1. Reviewing VODs, Trying to build full utilization of VOD material
 
-2. 
+2. Continue reviewing VODs
 
-3. 
+3. Time
 
 ## Damola
-1. 
+1. Made flashcards
 
-2. 
+2. Review more notes and work further on project 1
 
-3. 
+3. Proper blocking for spacing studying
 ---
 <h1>Friday</h1>
 
