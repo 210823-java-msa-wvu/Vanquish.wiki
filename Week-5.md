@@ -238,58 +238,58 @@
 
 
 ## Albert
-1. 
+1. Went over servlet example
 
-2. 
+2. Go over more of Servlet
 
-3. 
+3. Understanding Frontcontroller pattern
 
 ## Robert
-1. 
+1. Worked on diagrams for project
 
-2. 
+2. Finish diagrams, study for QC and Quizzes, Spend time programming 
 
-3. 
+3. QC results
 
 ## Dave
-1. 
+1. Went through Library Servlet
 
-2. 
+2. Get through Roadblock and Understand it, Take a Saturday break
 
-3. 
+3. Stuck on Library Servlet
 
 ## Anthony
-1. 
+1. Redo project
 
-2. 
+2. Work on project, study for quiz
 
-3. 
+3. Quiz
 
 ## Yousef
-1. 
+1. Study 
 
-2. 
+2. Study and work on project
 
-3. 
+3. Procrastination
 
 ## Sergio
-1. 
+1. Worked on tables for project 1
 
-2. 
+2. Work on tables, study HTML, JS, and controllers
 
-3. 
+3. Serial use on tables for primary keys
 
 ## Sylvestre
-1. 
+1. Worked on videos
 
-2. 
+2. Finish video, Study for QC, finish flashcards
 
-3. 
+3. Time for video 
 
 ## Damola
-1. 
+1. Worked on JS examples
 
-2. 
+2. Review Servlets and questions
 
-3. 
+3. Project
 ---
