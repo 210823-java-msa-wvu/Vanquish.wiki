@@ -61,60 +61,60 @@
 
 
 ## Albert
-1. 
+1. Continue working on backend, Have system to upload presentation, additional info, 
 
-2. 
+2. Working on servlet, and debugging
 
-3. 
+3. Unknown bugs
 
 ## Robert
-1. 
+1. Got Docker installed, Did well on 1 on 1, Review QC questions
 
-2. 
+2. Putting more time into project, have frontend visual 
 
-3. 
+3. Focusing on and Understanding HTML, Servlets
 
 ## Dave
-1. 
+1. Docker setup, work on project 1, models, controllers, packages setup
 
-2. 
+2. Forms, CSS, HTML will be next points of working
 
-3. 
+3. Work on speed
 
 ## Anthony
-1. 
+1. Getting Library Servlet and login setup, installed Docker
 
-2. 
+2. Project focus 
 
-3. 
+3. Project
 
 ## Yousef
-1. 
+1. Studied for 1 on 1
 
-2. 
+2. Review JS and Servlets
 
-3. 
+3. Focus and starting
 
 ## Sergio
-1. 
+1. Work on project 1 business logic
 
-2. 
+2. Work on project further
 
-3. 
+3. Servlets
 
 ## Sylvestre
-1. 
+1. Quiz, and 1 on 1. Worked on project backend
 
-2. 
+2. Continue working on project
 
-3. 
+3. Getting started on work
 
 ## Damola
-1. 
+1. Worked on project yesterday
 
-2. 
+2. Continue on project 
 
-3. 
+3. Servlets
 ---
 <h1>Wednesday</h1>
 
