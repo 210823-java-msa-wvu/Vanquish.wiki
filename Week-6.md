@@ -120,60 +120,60 @@
 
 
 ## Albert
-1. 
+1. Worked on and finished backend services
 
-2. 
+2. Test services
 
-3. 
+3. A lot of business rules
 
 ## Robert
-1. 
+1. Focus on Project 1, Completed most of Frontend with Login Screen
 
-2. 
+2. Will work on notes, make flashcards
 
-3. 
+3. Iffy internet and phone service due to weather inclement. Stress and Sleep.
 
 ## Dave
-1. 
+1. Saw Shang Chi, Caught up on notecards, setup docker
 
-2. 
+2. Test reimbursement adding
 
-3. 
+3. ROADGO: Relaxing
 
 ## Anthony
-1. 
+1. Got login working, Worked on JS html data input
 
-2. 
+2. Work on project, get employee info setup, link data
 
-3. 
+3. Figuring out Project workings
 
 ## Yousef
-1. 
+1. Worked on project 1
 
-2. 
+2. Work more on project 1
 
-3. 
+3. Procrastination
 
 ## Sergio
-1. 
+1. Worked on Project 1
 
-2. 
+2. Keep working on Project 1
 
-3. 
+3. Overwhelmed with Servlets and HTML, Pace
 
 ## Sylvestre
-1. 
+1. Slept a bit, implemented database and made some progress on Project
 
-2. 
+2. Continue working on project, Start working on Hackerrank questions
 
-3. 
+3. Coding questions, More Time
 
 ## Damola
-1. 
+1. Worked on project, Reviewed Hibernate notes
 
-2. 
+2. Work on project further
 
-3. 
+3. Servlets
 ---
 <h1>Thursday</h1>
 
