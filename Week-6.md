@@ -178,60 +178,60 @@
 <h1>Thursday</h1>
 
 ## Albert
-1. 
+1. Worked with Anthony to figure out cookie management, took a nap
 
-2. 
+2. Servlets, web HTML, JS, Work on a majority of Frontend today
 
-3. 
+3. Frontend is unfamiliar
 
 ## Robert
-1. 
+1. Weather knocked out internet, Worked on notes, made flashcards
 
-2. 
+2. Refactor project to work with hibernate
 
-3. 
+3. Not understanding controllers, servlets, and hibernate, also weather.
 
 ## Dave
-1. 
+1. Didn't do anything
 
-2. 
+2. Focus on Project 1, work on shell, decide whether to implement hibernate
 
-3. 
+3. Feeling a couple days behind
 
 ## Anthony
-1. 
+1. With Albert discovered cookie utilization
 
-2. 
+2. Work on page for employee interactions
 
-3. 
+3. Project work motivations
 
 ## Yousef
-1. 
+1. Worked on project, learned Hibernate
 
-2. 
+2. Work on project
 
-3. 
+3. Finishing project
 
 ## Sergio
-1. 
+1. Worked on Project 1
 
-2. 
+2. Project 1 
 
-3. 
+3. Servlet connection, Project 1 overall
 
 ## Sylvestre
-1. 
+1. Reevaluated DB, Started on models 
 
-2. 
+2. Servlets and Controllers
 
-3. 
+3. Servlets and Controllers
 
 ## Damola
-1. 
+1. Talked with Yousef to figure out model and table setup
 
-2. 
+2. Work on Servlet, and Controller
 
-3. 
+3. Servlet and frontend work
 ---
 <h1>Friday</h1>
 
