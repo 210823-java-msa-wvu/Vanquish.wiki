@@ -237,58 +237,58 @@
 
 
 ## Albert
-1. 
+1. Finished employee functions, 
 
-2. 
+2. Work on project
 
-3. 
+3. Http Do put 
 
 ## Robert
-1. 
+1. Worked on Notes for Hibernate, devops, and ACID
 
-2. 
+2. Work on project further
 
-3. 
+3. Everything with project 1, Hibernate utilization 
 
 ## Dave
-1. 
+1. Made a good push on project 1, Shell working, repos and models
 
-2. 
+2. General Project 1 work
 
-3. 
+3. Connecting the JS submit form
 
 ## Anthony
-1. 
+1. Had input null disconnect
 
-2. 
+2. Work on project today
 
-3. 
+3. Information input/ receiving 
 
 ## Yousef
-1. 
+1. Worked on project
 
-2. 
+2. Work on project
 
-3. 
+3. Frontcontroller and Tomcat
 
 ## Sergio
-1. 
+1. Worked on project 1, Still working on business logic
 
-2. 
+2. Work on project 1, finish backend
 
-3. 
+3. Frontend understanding, Time, Power struggles
 
 ## Sylvestre
-1. 
+1. Worked on project 1 very late, will stick with JDBC
 
-2. 
+2. Get as much done on project 1 so it's not last minute
 
-3. 
+3. JS,Frontcontroller and Servlets, More time 
 
 ## Damola
-1. 
+1. Worked on project yesterday outlined index and landing pages
 
-2. 
+2. Work on project further, plan kanban further, 
 
-3. 
+3. Implementation action, and cascade action
 ---
