@@ -2,60 +2,60 @@
 
 
 ## Albert
-1. 
+1. Worked on project, need to finish benco special properties
 
-2. 
+2. Work on testing
 
-3. 
+3. Worry about bugs and QCs
 
 ## Robert
-1. 
+1. Worked on project, got basic structure of forms down
 
-2. 
+2. Servlet and controller work
 
-3. 
+3. Implementation of topics
 
 ## Dave
-1. 
+1. Worked on project 1, relaxed and worked further
 
-2. 
+2. Work on roadblock
 
-3. 
+3. Adding to the database, QC and quiz
 
 ## Anthony
-1. 
+1. Rested and worked on project, 
 
-2. 
+2. Work on project further
 
-3. 
+3. Null point in data, Weekend procrastination
 
 ## Yousef
-1. 
+1. Worked on project, studied 
 
-2. 
+2. Study for QC, work on project
 
-3. 
+3. Deciding where to start
 
 ## Sergio
-1. 
+1. Burnt out with work 
 
-2. 
+2. Working on project 1
 
-3. 
+3. Connecting Html with controller and js, QC, being more effective on project
 
 ## Sylvestre
-1. 
+1. Worked on project, Played soccer, and went over QC topics.
 
-2. 
+2. Work on project further
 
-3. 
+3. Implementation of topics in projects
 
 ## Damola
-1. 
+1. Work on project and study some
 
-2. 
+2. Work on project further
 
-3. 
+3. Connection to local host
 ---
 <h1>Tuesday</h1>
 
