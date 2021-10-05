@@ -102,11 +102,11 @@
 3. Postgresql connection issue
 
 ## Sylvestre
-1. 
+1. Went to sleep worked on project
 
-2. 
+2. Work on project
 
-3. 
+3. Tomcat working
 
 ## Damola
 1. Angular and project JS
