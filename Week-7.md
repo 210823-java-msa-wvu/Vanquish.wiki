@@ -60,46 +60,46 @@
 <h1>Tuesday</h1>
 
 ## Albert
-1. 
+1. Watched Free Guy, slept at 10
 
-2. 
+2. Plan to finish basics for project and fix bugs
 
-3. 
+3. Bugs
 
 ## Robert
-1. 
+1. Worked on notes, and projects
 
-2. 
+2. Figure out onclick action
 
-3. 
+3. Bugs, and not understanding project breaking
 
 ## Dave
-1. 
+1. Got add reimbursements working
 
-2. 
+2. Work on flashcards more, work on project 1 later
 
-3. 
+3. Getting Radio buttons to work
 
 ## Anthony
-1. 
+1. Went over angular, Worked on project some 
 
-2. 
+2. Work on project some more
 
-3. 
+3. Errors
 
 ## Yousef
-1. 
+1. Worked on project
 
-2. 
+2. Work on servlets
 
-3. 
+3. Time management
 
 ## Sergio
-1. 
+1. Worked on project front controllers
 
-2. 
+2. Work on project further
 
-3. 
+3. Postgresql connection issue
 
 ## Sylvestre
 1. 
@@ -109,11 +109,11 @@
 3. 
 
 ## Damola
-1. 
+1. Angular and project JS
 
-2. 
+2. Controller integration
 
-3. 
+3. Quiz results and Hibernate
 ---
 <h1>Wednesday</h1>
 
