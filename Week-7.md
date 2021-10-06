@@ -118,60 +118,60 @@
 <h1>Wednesday</h1>
 
 ## Albert
-1. 
+1. Finished project
 
-2. 
+2. Debugging
 
-3. 
+3. Debugging
 
 ## Robert
-1. 
+1. Spent time on project, got logic to go through from frontend to backend, started looking into CSS
 
-2. 
+2. Figure out login, form design, Employee design 
 
-3. 
+3. JSON error, Project bugs and breaks, maintaining focus
 
 ## Dave
-1. 
+1. Ear infection dealt issues, Put down to paper business logic
 
-2. 
+2. Work on cookies
 
-3. 
+3. Session logging, and new material
 
 ## Anthony
-1. 
+1. Worked on project more
 
-2. 
+2. Work on project more
 
-3. 
+3. Errors in project
 
 ## Yousef
-1. 
+1. Worked on project
 
-2. 
+2. Work on project and look at Angular
 
-3. 
+3. Getting project done on time, learning Angular
 
 ## Sergio
-1. 
+1. Focused on project 1, made landing page
 
-2. 
+2. Working on project
 
-3. 
+3. Getting login to work
 
 ## Sylvestre
-1. 
+1. Made forms and work on servlets and backend
 
-2. 
+2. Go over Tomcat with Dan, and take notes on reimbursement demo, work further on project
 
-3. 
+3. Tomcat connection working
 
 ## Damola
-1. 
+1. Worked on forms, made significant progress
 
-2. 
+2. Work on approval forms and set up session logging
 
-3. 
+3. New material and keeping up daily reviews
 ---
 <h1>Thursday</h1>
 
