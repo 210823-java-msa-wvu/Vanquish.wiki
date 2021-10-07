@@ -234,58 +234,58 @@
 <h1>Friday</h1>
 
 ## Albert
-1. 
+1. Studied Angular, 
 
-2. 
+2. Test project 1
 
-3. 
+3. Fix existing issues
 
 ## Robert
-1. 
+1. Worked more on project
 
-2. 
+2. Continue working on project, work more on angular hero
 
-3. 
+3. Cookie and session management as roadblock 
 
 ## Dave
-1. 
+1. Focused on project, using json for data passing 
 
-2. 
+2. Focusing on project
 
-3. 
+3. Falling behind on angular
 
 ## Anthony
-1. 
+1. Worked on project business logic and tables
 
-2. 
+2. Try to figure out current issue
 
-3. 
+3. Project frontend table update 
 
 ## Yousef
-1. 
+1. Worked on project, looked over angular
 
-2. 
+2. More work on project and Angular work
 
-3. 
+3. Finishing project and studying new material
 
 ## Sergio
-1. 
+1. Worked on project
 
-2. 
+2. Work on project further
 
-3. 
+3. http session management and cookie action
 
 ## Sylvestre
-1. 
+1. Worked more on project, focused on angular
 
-2. 
+2. Look over JS and json, sessions as well, finish project by Saturday
 
-3. 
+3. Json and JS
 
 ## Damola
-1. 
+1. Worked on project, figured out annotation errors, look over tomorrow subjects
 
-2. 
+2. Work on project further, get towards session management and frontend value insertion
 
-3. 
+3. Project work
 ---
