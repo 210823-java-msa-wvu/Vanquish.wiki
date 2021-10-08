@@ -243,59 +243,65 @@
 <h1>Friday</h1>
 
 ## Albert
-1. 
 
-2. 
+1. Fixed discovered bugs in project 
 
-3. 
+2. Work on more bugs, add an auto log in feature
+
+3. Making the design look good
 
 ## Robert
 
-1. 
+1. Figured out login, cookie creation, made ugly webpage, worked on tour of heroes
 
-2. 
+2. Work more on project, html redirects, login cookie to various backend features, System log out
 
-3. 
+3. Above mentioned and completing on time
 
 ## Dave
-1. 
 
-2. 
+1. Working on project, got CRUD methods working
 
-3. 
+2. Either study Angular or work further on project
+
+3. Angular and review
+
 ## Anthony
 
-1. 
+1. Finishing project
 
-2. 
+2. Finish math, user validations
 
-3. 
+3. Putting aside time to study
+
 ## Yousef
-1. 
 
-2. 
+1. Worked on the project
 
-3. 
+2. Work on project, study Angular
+
+3. Getting studying done while working on project
 
 ## Sergio
-1. 
+1. Worked on project, did login connection
 
-2. 
+2. Refactoring database
 
-3. 
+3. Studying
 
 ## Sylvestre
 
-1. 
+1. Finished some html and backend, need to work on frontend
 
-2. 
+2. CSS, controllers, and testing 
 
-3. 
+3. Time
+
 ## Damola
 
-1. 
+1. Worked on project, form setups, and basic site flow created
 
-2. 
+2. Work on frontend and backend connection, JS files, Angular and tour of heroes 
 
-3. 
+3. Project file connection
 ---
