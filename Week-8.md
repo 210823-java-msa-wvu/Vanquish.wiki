@@ -1,1 +1,60 @@
-Placeholder
+<h1>Monday</h1>
+
+
+## Albert
+1. 
+
+2. 
+
+3. 
+
+## Robert
+1. 
+
+2. 
+
+3. 
+
+## Dave
+1. 
+
+2. 
+
+3. 
+
+## Anthony
+1. 
+
+2. 
+
+3. 
+
+## Yousef
+1. 
+
+2. 
+
+3. 
+
+## Sergio
+1. 
+
+2. 
+
+3. 
+
+## Sylvestre
+1. 
+
+2. 
+
+3. 
+
+## Damola
+1. 
+
+2. 
+
+3. 
+---
+<h1>Tuesday</h1>
